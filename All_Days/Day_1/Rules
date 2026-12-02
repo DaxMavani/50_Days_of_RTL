@@ -1,6 +1,0 @@
-1. Use CamelCase or snake_case
-2. Add _in for inuts and _out for outputs as suffixes
-3. Parameters, COnstraints should always be in Upper case only. Ex: FIFO_DEPTH
-4. Include Polarity for indicating active low signals. rst_n = active low, rst = active high
-5. Define the top file correctly like alu_4bit.v
-6. use Multi Line comments to explain the code and put the dateof last commit with the author who has done it. 
