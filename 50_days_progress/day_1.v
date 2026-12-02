@@ -22,11 +22,11 @@ Assignment: Develop the half adder using the correct naming technologies.
   2 inputs and 2 outputs. where, a sum and a carry is present. Now, sum = a xor b and carry = ab */
 
   module half_adder (
-    input  wire a, b,
-    output reg  sum, carry
+    input  wire a_in, b_in,
+    output reg  sum_out, carry_out
 );
     always @(*) begin
-        sum   <= a ^ b;
-        carry <= a & b;
+        sum_out   <= a ^ b;
+        carry_out <= a & b;
     end
 endmodule
