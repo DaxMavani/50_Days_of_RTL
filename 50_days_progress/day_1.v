@@ -26,7 +26,7 @@ Assignment: Develop the half adder using the correct naming technologies.
     output reg  sum_out, carry_out
 );
     always @(*) begin
-        sum_out   <= a ^ b;
-        carry_out <= a & b;
+        sum_out   <= a_in ^ b_in;
+        carry_out <= a_in & b_in;
     end
 endmodule
